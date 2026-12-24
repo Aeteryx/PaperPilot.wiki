@@ -4,6 +4,8 @@
 
 Choose **Open folder**, select `StarNotes` and grant access when prompted. Open `guide/summer.md`, `data/targets.json` and `journal/07-12.md` in that order. The filter on the left searches **filenames**. To find words inside a file, click in the editor and press `Ctrl+F`.
 
+A pencil on the file icon in the sidebar and tab marks unsaved edits. It disappears when you save.
+
 ## Keep two files open for comparison
 
 Right-click the middle tab, `targets.json`. Close the tabs to its right to keep the guide and the JSON file. Use the tab strip for this. The menu in the file tree includes actions that rename, move or delete files on disk.

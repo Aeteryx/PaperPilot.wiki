@@ -2,6 +2,8 @@
 
 [首页](https://github.com/Aeteryx/PaperPilot/wiki/Home)　/　[English](https://github.com/Aeteryx/PaperPilot/wiki/Code-en-US)
 
+双栏视图的链环按钮可以开关同步滚动。Markdown、JSON、XML、YAML 和 SVG 各自记住设置。
+
 ## 在 JSON 里找一颗星
 
 打开 `data/targets.json`，在预览树中依次展开 `targets` 和 `0`，找到织女星 Vega。把左侧第一个 `magnitude` 从 `0.03` 改成 `0.04`，观察右侧数值，再按 `Ctrl+Z` 撤销。

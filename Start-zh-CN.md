@@ -8,7 +8,7 @@
 
 ## 从压缩包启动
 
-1. 在 [3.4.0 下载页](https://github.com/Aeteryx/PaperPilot/releases/tag/v3.4.0) 选择 `PaperPilot-3.4.0-dist.zip`，完整解压。
+1. 在 [3.5.0 下载页](https://github.com/Aeteryx/PaperPilot/releases/tag/v3.5.0) 选择 `PaperPilot-3.5.0-dist.zip`，完整解压。
 2. 电脑已安装 Node.js 时，在 `dist` 文件夹的地址栏输入 `powershell` 并回车，运行 `node start.mjs`。
 3. 打开终端显示的地址，默认是 `http://127.0.0.1:8000/`。编辑期间保留终端窗口。
 

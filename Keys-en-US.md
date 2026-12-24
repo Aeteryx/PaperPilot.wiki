@@ -6,6 +6,8 @@ On first launch, PaperPilot follows your browser's language preferences and fall
 
 Open **About → Keyboard shortcuts** for a quick reminder. Click inside the editor before searching, undoing or indenting.
 
+PaperPilot uses local fonts based on your browser language. Changing the interface language leaves the file encoding untouched.
+
 ![Keyboard shortcuts selected in the About dialog](https://raw.githubusercontent.com/wiki/Aeteryx/PaperPilot/images/en-US/keys.png)
 
 | Action | Windows | macOS |

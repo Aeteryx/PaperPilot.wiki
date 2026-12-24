@@ -4,16 +4,16 @@
 
 ## Before going offline
 
-Get `PaperPilot-3.4.0-dist.zip` and its `.zip.sha256` file from the [release page](https://github.com/Aeteryx/PaperPilot/releases/tag/v3.4.0). After copying both files, run this in PowerShell on the destination computer, in the folder containing the ZIP.
+Get `PaperPilot-3.5.0-dist.zip` and its `.zip.sha256` file from the [release page](https://github.com/Aeteryx/PaperPilot/releases/tag/v3.5.0). After copying both files, run this in PowerShell on the destination computer, in the folder containing the ZIP.
 
 ```powershell
-(Get-FileHash .\PaperPilot-3.4.0-dist.zip -Algorithm SHA256).Hash
+(Get-FileHash .\PaperPilot-3.5.0-dist.zip -Algorithm SHA256).Hash
 ```
 
-Compare the result with the checksum file. Letter case doesn't matter. For 3.4.0, expect the value below. If it differs, copy or download the archive again before using it.
+Compare the result with the checksum file. Letter case doesn't matter. For 3.5.0, expect the value below. If it differs, copy or download the archive again before using it.
 
 ```text
-8dc33d17851cc0b2412c3bc3189f3b9e28e67697a8a140bd943cbed1792c3d4f
+d70d3e5ee4a520a70df916851e1c7d88a09fc7418675a361a850316a0a05c218
 ```
 
 ## Choose how to start

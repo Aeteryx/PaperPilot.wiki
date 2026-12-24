@@ -14,4 +14,4 @@
 
 非营利分享时，随附完整协议，保留适用的版权、署名和第三方声明。修改版要明确说明改动，不能冒充官方版本。
 
-以上是常见场景的简要说明。完整条款可在「关于」底部打开，或查阅[中文协议](https://github.com/Aeteryx/PaperPilot/blob/v3.4.0/LICENSE.zh-CN.txt)和[英文协议](https://github.com/Aeteryx/PaperPilot/blob/v3.4.0/LICENSE)。第三方组件分别适用各自的许可证，见「关于 → 第三方组件」和[第三方声明](https://github.com/Aeteryx/PaperPilot/blob/v3.4.0/THIRD_PARTY_NOTICES.md)。
+以上是常见场景的简要说明。完整条款可在「关于」底部打开，或查阅[中文协议](https://github.com/Aeteryx/PaperPilot/blob/v3.5.0/LICENSE.zh-CN.txt)和[英文协议](https://github.com/Aeteryx/PaperPilot/blob/v3.5.0/LICENSE)。第三方组件分别适用各自的许可证，见「关于 → 第三方组件」和[第三方声明](https://github.com/Aeteryx/PaperPilot/blob/v3.5.0/THIRD_PARTY_NOTICES.md)。

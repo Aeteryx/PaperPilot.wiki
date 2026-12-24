@@ -1,4 +1,6 @@
-# PaperPilot · 3.4.0
+# PaperPilot · 3.5.0
+
+[下载 3.5.0 / Download 3.5.0](https://github.com/Aeteryx/PaperPilot/releases/tag/v3.5.0) · [同步滚动与语法提示](https://github.com/Aeteryx/PaperPilot/wiki/Markdown-zh-CN) · [Scroll sync and syntax tips](https://github.com/Aeteryx/PaperPilot/wiki/Markdown-en-US)
 
 第一次使用？从[写一份观测记录](https://github.com/Aeteryx/PaperPilot/wiki/Start-zh-CN)开始。遇到乱码，先看[如何按原编码重新打开](https://github.com/Aeteryx/PaperPilot/wiki/Encoding-zh-CN)。
 

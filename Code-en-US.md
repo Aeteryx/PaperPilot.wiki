@@ -2,6 +2,8 @@
 
 [Home](https://github.com/Aeteryx/PaperPilot/wiki/Home)　/　[简体中文](https://github.com/Aeteryx/PaperPilot/wiki/Code-zh-CN)
 
+Use the chain icon in split view to toggle synchronized scrolling. Markdown, JSON, XML, YAML and SVG each remember their own setting.
+
 ## Find a star in a JSON file
 
 Open `data/targets.json`. In the preview, expand `targets` and then `0` to find Vega. Change the first `magnitude` in the editor from `0.03` to `0.04`. Watch the value change on the right, then press `Ctrl+Z` to undo.

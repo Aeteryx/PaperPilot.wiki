@@ -6,6 +6,8 @@
 
 点「关于 → 键盘快捷键」随时查看下表。查找、撤销或缩进前，先点一下编辑区。
 
+页面按浏览器的语言偏好选用本机字体。切换界面语言只改变菜单和提示，不会转换文件编码。
+
 ![关于窗口中的键盘快捷键选项卡](https://raw.githubusercontent.com/wiki/Aeteryx/PaperPilot/images/zh-CN/keys.png)
 
 | 操作 | Windows | macOS |

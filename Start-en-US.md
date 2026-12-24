@@ -8,7 +8,7 @@ Already looking at this screen? Skip ahead to **Write a field note**. Desktop Ed
 
 ## Start the editor
 
-1. Download `PaperPilot-3.4.0-dist.zip` from the [3.4.0 release](https://github.com/Aeteryx/PaperPilot/releases/tag/v3.4.0) and extract the whole archive.
+1. Download `PaperPilot-3.5.0-dist.zip` from the [3.5.0 release](https://github.com/Aeteryx/PaperPilot/releases/tag/v3.5.0) and extract the whole archive.
 2. On Windows with Node.js installed, open `dist` in File Explorer. Type `powershell` in the address bar, press Enter and run `node start.mjs`.
 3. Open the address printed in the terminal, usually `http://127.0.0.1:8000/`. Leave the terminal open while you work.
 

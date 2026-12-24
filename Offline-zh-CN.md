@@ -4,16 +4,16 @@
 
 ## 在联网电脑上准备
 
-从[下载页](https://github.com/Aeteryx/PaperPilot/releases/tag/v3.4.0)一起取回 `PaperPilot-3.4.0-dist.zip` 和同名的 `.zip.sha256` 文件。复制到目标电脑后，在压缩包所在目录打开 PowerShell，运行以下命令。
+从[下载页](https://github.com/Aeteryx/PaperPilot/releases/tag/v3.5.0)一起取回 `PaperPilot-3.5.0-dist.zip` 和同名的 `.zip.sha256` 文件。复制到目标电脑后，在压缩包所在目录打开 PowerShell，运行以下命令。
 
 ```powershell
-(Get-FileHash .\PaperPilot-3.4.0-dist.zip -Algorithm SHA256).Hash
+(Get-FileHash .\PaperPilot-3.5.0-dist.zip -Algorithm SHA256).Hash
 ```
 
-与校验文件逐字核对，字母大小写可以忽略。3.4.0 的压缩包应得到下面的值。如果不同，先重新复制或下载。
+与校验文件逐字核对，字母大小写可以忽略。3.5.0 的压缩包应得到下面的值。如果不同，先重新复制或下载。
 
 ```text
-8dc33d17851cc0b2412c3bc3189f3b9e28e67697a8a140bd943cbed1792c3d4f
+d70d3e5ee4a520a70df916851e1c7d88a09fc7418675a361a850316a0a05c218
 ```
 
 ## 选一种启动方式

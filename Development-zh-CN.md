@@ -2,7 +2,7 @@
 
 [首页](https://github.com/Aeteryx/PaperPilot/wiki/Home)　/　[English](https://github.com/Aeteryx/PaperPilot/wiki/Development-en-US)
 
-只想用编辑器，可以跳过这一页。要复现截图里的版本，请使用 [v3.4.0 源码](https://github.com/Aeteryx/PaperPilot/tree/v3.4.0)。准备 Node.js 20.19 以上的 20.x 版本，或 22.12 及以上版本，以及兼容的 pnpm。
+只想用编辑器，可以跳过这一页。要复现截图里的版本，请使用 [v3.5.0 源码](https://github.com/Aeteryx/PaperPilot/tree/v3.5.0)。准备 Node.js 20.19 以上的 20.x 版本，或 22.12 及以上版本，以及兼容的 pnpm。
 
 ## 本地开发
 

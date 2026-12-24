@@ -1,4 +1,4 @@
-[PaperPilot · 3.4.0](https://github.com/Aeteryx/PaperPilot/wiki/Home)
+[PaperPilot · 3.5.0](https://github.com/Aeteryx/PaperPilot/wiki/Home)
 
 **简体中文**
 

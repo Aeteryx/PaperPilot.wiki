@@ -14,4 +14,4 @@ Commercializing PaperPilot itself, a substantial part of it or a derivative requ
 
 For noncommercial sharing, include the complete license and retain applicable copyright, attribution and third-party notices. Clearly identify modified versions and avoid presenting them as official releases.
 
-This page summarizes common cases. Read the [full license](https://github.com/Aeteryx/PaperPilot/blob/v3.4.0/LICENSE) from the project or open it at the bottom of **About**. Third-party components have their own terms. See **About → Third-party components** and the [third-party notices](https://github.com/Aeteryx/PaperPilot/blob/v3.4.0/THIRD_PARTY_NOTICES.md).
+This page summarizes common cases. Read the [full license](https://github.com/Aeteryx/PaperPilot/blob/v3.5.0/LICENSE) from the project or open it at the bottom of **About**. Third-party components have their own terms. See **About → Third-party components** and the [third-party notices](https://github.com/Aeteryx/PaperPilot/blob/v3.5.0/THIRD_PARTY_NOTICES.md).

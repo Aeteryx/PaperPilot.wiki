@@ -2,7 +2,7 @@
 
 [Home](https://github.com/Aeteryx/PaperPilot/wiki/Home)　/　[简体中文](https://github.com/Aeteryx/PaperPilot/wiki/Development-zh-CN)
 
-For the version shown here, use the [v3.4.0 source](https://github.com/Aeteryx/PaperPilot/tree/v3.4.0). You'll need Node.js 20.x from 20.19 onward or Node.js 22.12 or later, plus a compatible version of pnpm.
+For the version shown here, use the [v3.5.0 source](https://github.com/Aeteryx/PaperPilot/tree/v3.5.0). You'll need Node.js 20.x from 20.19 onward or Node.js 22.12 or later, plus a compatible version of pnpm.
 
 ## Run locally
 
